@@ -1,1 +1,0 @@
-# Definición de la estrategia
