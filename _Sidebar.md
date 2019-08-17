@@ -1,4 +1,4 @@
-## PROYECTO
+## Proyecto
 * [Home][home]
   * [Semana 1][semana1]
 
