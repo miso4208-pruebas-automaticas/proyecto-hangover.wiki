@@ -2,4 +2,4 @@
  Habitica
 # MOBILE:
  Habitica
- Wikipedia
+ Calendula
