@@ -8,5 +8,11 @@ La interacción es generada por medio de un avatar, que es privado, es decir otr
 Existen desafios y manejo de niveles a medida que se van superando tareas, haciendo que la interaccion con la aplicación sea interesante y retadora. Al ser un juego de productividad permite el registro del avance diario, permitiendo su seguimiento en la aplicacion web o movil. |
 
 ## 2. Funcionalidades que hacen parte del Core y deben ser probadas
+| Descripción |
+| --- |
+| Registro en la aplicacion autenticacion
+Creacion de avatar.
+Registro CRUD de tareas (habitos buenos y malos)| 
+Adicionar reconocimientos
 ## 3. Estrategia de pruebas
 ## 4. Arquitectura propuesta
