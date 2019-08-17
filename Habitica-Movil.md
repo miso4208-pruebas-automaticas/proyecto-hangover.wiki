@@ -14,5 +14,9 @@ Existen desafios y manejo de niveles a medida que se van superando tareas, hacie
 Creacion de avatar.
 Registro CRUD de tareas (habitos buenos y malos)| 
 Adicionar reconocimientos
+Programación de tareas
+Gamification
+Creación de equipos
+
 ## 3. Estrategia de pruebas
 ## 4. Arquitectura propuesta
