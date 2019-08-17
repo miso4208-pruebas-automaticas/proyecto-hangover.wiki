@@ -7,5 +7,10 @@ Calendula permite agrupar automaticamente si se cruzan alarmas en una sola, iden
 La aplicación permite el registro de varias personas, es decir llevar la rutina de medicamentos de varios pacientes.
 La aplicación no cuenta con modulo de autenticación, ni registro.|
 ## 2. Funcionalidades que hacen parte del Core y deben ser probadas
+| Funcionalidades |
+| --- |
+| Registro de medicamentos
+Alertas
+Listar rutinas| 
 ## 3. Estrategia de pruebas
 ## 4. Arquitectura propuesta
