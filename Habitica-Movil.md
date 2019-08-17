@@ -12,12 +12,12 @@ Existen desafios y manejo de niveles a medida que se van superando tareas, hacie
 | --- |
 | Registro en la aplicacion autenticacion
 Creacion de avatar.
-Registro CRUD de tareas (habitos buenos y malos)| 
+Registro CRUD de tareas (habitos buenos y malos)
 Adicionar reconocimientos
 Programación de tareas
 Gamification
 Social
 Shopify
-Mensajes
+Mensajes| 
 ## 3. Estrategia de pruebas
 ## 4. Arquitectura propuesta
