@@ -16,7 +16,8 @@ Registro CRUD de tareas (habitos buenos y malos)|
 Adicionar reconocimientos
 Programación de tareas
 Gamification
-Creación de equipos
-
+Social
+Shopify
+Mensajes
 ## 3. Estrategia de pruebas
 ## 4. Arquitectura propuesta
