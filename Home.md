@@ -1,4 +1,8 @@
-### Integrantes de Hangover
+## Proyecto
+[Enunciado](https://miso-4208-labs.gitlab.io/talleres/proyecto.html)
+
+
+## Integrantes de Hangover
 
 | Nombre                        | Cargo-Rol |
 |-------------------------------|-----------|
