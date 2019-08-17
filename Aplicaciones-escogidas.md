@@ -3,5 +3,5 @@ A continuación relacionamos las aplicaciones escogidas por el equipo, estas apl
 ## WEB: 
  Habitica
 ## MOBILE:
- Habitica
- Calendula
+ |Habitica |
+ |Calendula|
