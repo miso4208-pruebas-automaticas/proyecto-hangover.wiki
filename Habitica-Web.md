@@ -15,4 +15,17 @@ Creacion de avatar.
 Registro CRUD de tareas (habitos buenos y malos)| 
 Adicionar reconocimientos
 ## 3. Estrategia de pruebas
+### 3.1 Descripción de la aplicación
+
+Habitica es una aplicación de seguimiento a tareas diarias catalogado como una app de productividad por medio de juego de roles.
+
+### 3.2 Contexto de ejecución del proceso de pruebas
+
+
+### 3.3 Objetivos del proceso de pruebas
+
+### 3.4 Funcionalidades a probar
+
+### 3.5  Tipos y niveles de pruebas.
+* Pruebas de caja negra: Para conocer funcionalidades, entender integraciones.
 ## 4. Arquitectura propuesta
