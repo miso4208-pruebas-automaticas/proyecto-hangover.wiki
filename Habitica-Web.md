@@ -41,3 +41,5 @@ Inicialmente se busca:
 Se realizaran pruebas de integración y aceptación, estas ultimas teniendo en cuenta que para esta fase del proyecto realizaremos una aproximación a la aplicación y su uso, el tipo es caja negra ya que se verificara el cumplimiento de requisitos funcionales, sin adentrar en la construcción y ejecución del código.
 
 ## 4. Arquitectura propuesta
+
+Para las pruebas iniciales de aproximación tenemos planteado usar CasperJS, por la facilidad para su uso, ademas por la exploración que se puede realizar a la aplicación.
