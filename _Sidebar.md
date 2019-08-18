@@ -1,7 +1,7 @@
 ## Proyecto
 * [Home](#home)
-  * [Bitacora](#bitacora)
-  * [Sprint 1](#sprint1)
+  * [Bitacora](bitacora)
+  * [Sprint 1](sprint1)
     * Microsprint 1
       * [Habitica Web](#habitica-web)
       * [Habitica Mobile](#habitica-mobile)
