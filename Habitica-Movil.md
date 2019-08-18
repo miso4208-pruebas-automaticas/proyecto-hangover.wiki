@@ -22,16 +22,23 @@ Mensajes|
 ## 3. Estrategia de pruebas
 ### 3.1 Descripción de la aplicación
 
-Habitica es una aplicación de seguimiento a tareas diarias catalogado como una app de productividad por medio de juego de roles.
+Habitica es una aplicación de seguimiento a tareas diarias catalogado como una app de productividad por medio de juego de roles. La arquitectura de esta aplicación es Kotlin que corre sobre la máquina virtual de JAVA, el proyecto está construido con Gradle como manejador de paquetes y Android-tools. El proyecto cuenta con 67 contribuidores.
 
 ### 3.2 Contexto de ejecución del proceso de pruebas
-
-
+Para esta fase de exploración de pruebas se cuenta con 4 Ingenieros y 12 horas semanales cada uno, los recursos a nivel de equipos son a nivel general celulares Android, con 4 GB de RAM conectados a red 4G.
 ### 3.3 Objetivos del proceso de pruebas
+* Entender el funcionamiento y servicios de la aplicación.
+* Identificar los puntos sensibles en sus funcionalidades.
+* Conocer la aplicación.
 
 ### 3.4 Funcionalidades a probar
+* Registro
+* Autenticación
+* Administración tareas y habitos.
+* Seguimiento del proceso.
+* Alertas.
 
 ### 3.5  Tipos y niveles de pruebas.
-* Pruebas de caja negra: Para conocer funcionalidades, entender integraciones.
- 
+Las pruebas que se realizaran son exploratorias, de nivel aceptación en condiciones reales  y celulares personales.
+
 ## 4. Arquitectura propuesta
