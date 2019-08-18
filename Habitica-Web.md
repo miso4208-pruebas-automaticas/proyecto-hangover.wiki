@@ -21,7 +21,7 @@ Habitica es una aplicación de seguimiento a tareas diarias catalogado como una 
 
 ### 3.2 Contexto de ejecución del proceso de pruebas
 Las horas que invertiremos para la ejecucion del plan de pruebas es 20 horas semanales por desarrollador, se cuenta con un equipo de cuatro ingenieros, que distribuiran su capacidad entre las aplicaciones que seran probadas.
-A nivel de infraestructura contamos con cuentas de AWS con creditos educativos, en caso que se requiera, y servidores remotos en la universidad (No se ha definido especificaciones).
+A nivel de infraestructura contamos con cuentas de AWS con creditos educativos, en caso que se requiera, y maquinas virtuales en la universidad (No se ha definido especificaciones).
 
 
 ### 3.3 Objetivos del proceso de pruebas
