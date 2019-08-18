@@ -8,6 +8,14 @@ Al registrar las tareas las convierte en un desafío donde las personas van gana
 La interacción es generada por medio de un avatar, que es privado, es decir otro usuario no tiene acceso a este.
 Existen desafíos y manejo de niveles a medida que se van superando tareas, haciendo que la interacción con la aplicación sea interesante y retadora. Al ser un juego de productividad permite el registro del avance diario, permitiendo su seguimiento en la aplicación web o móvil. |
 
+## 2. Funcionalidades que hacen parte del Core y deben ser probadas
+| Funcionalidades |
+| --- |
+| Registro en la aplicación autenticación
+Creación de avatar.
+Registro CRUD de tareas (hábitos buenos y malos)| 
+Adicionar reconocimientos
+
 ## 3. Estrategia de pruebas
 ### 3.1 Descripción de la aplicación
 
@@ -36,5 +44,4 @@ Esta primera fase cuenta con 4 ingenieros con 12 horas semanales cada uno, en un
 
 ## 4. Arquitectura propuesta
 
-Inicialmente definimos usar APPIUM, ya que ofrece la posibilidad de realizar pruebas E2E , esta herramienta esta basada en Selenium.
 Inicialmente definimos usar APPIUM, ya que ofrece la posibilidad de realizar pruebas E2E , esta herramienta esta basada en Selenium.
