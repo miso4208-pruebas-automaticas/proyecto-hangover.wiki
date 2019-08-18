@@ -1,18 +1,19 @@
-## Dirección del repositorio: https://github.com/miso4208-pruebas-automaticas/habitica.git
+## Dirección del repositorio: 
+https://github.com/miso4208-pruebas-automaticas/habitica.git
 ## 1. Explicación General de la Aplicación
 | Descripción |
 | --- |
 | Habitica es una aplicación de seguimiento a tareas diarias catalogado como una app de productividad por medio de juego de roles.
-Al registrar las tareas las convierte en un desafio donde las personas van ganando poderes por cumplir con sus tareas.
+Al registrar las tareas las convierte en un desafío donde las personas van ganando poderes por cumplir con sus tareas.
 La interacción es generada por medio de un avatar, que es privado, es decir otro usuario no tiene acceso a este.
-Existen desafios y manejo de niveles a medida que se van superando tareas, haciendo que la interaccion con la aplicación sea interesante y retadora. Al ser un juego de productividad permite el registro del avance diario, permitiendo su seguimiento en la aplicacion web o movil. |
+Existen desafíos y manejo de niveles a medida que se van superando tareas, haciendo que la interacción con la aplicación sea interesante y retadora. Al ser un juego de productividad permite el registro del avance diario, permitiendo su seguimiento en la aplicación web o móvil. |
 
 ## 2. Funcionalidades que hacen parte del Core y deben ser probadas
 | Funcionalidades |
 | --- |
-| Registro en la aplicacion autenticacion
-Creacion de avatar.
-Registro CRUD de tareas (habitos buenos y malos)| 
+| Registro en la aplicación autenticación
+Creación de avatar.
+Registro CRUD de tareas (hábitos buenos y malos)| 
 Adicionar reconocimientos
 ## 3. Estrategia de pruebas
 ### 3.1 Descripción de la aplicación
@@ -20,8 +21,8 @@ Adicionar reconocimientos
 Habitica es una aplicación de seguimiento a tareas diarias catalogado como una app de productividad por medio de juego de roles. A nivel de arquitectura es cliente servidor, trabaja con NODE 10, express y NPM 6. El front esta construido en VUE.  
 
 ### 3.2 Contexto de ejecución del proceso de pruebas
-Las horas que invertiremos para la ejecucion del plan de pruebas es 20 horas semanales por desarrollador, se cuenta con un equipo de cuatro ingenieros, que distribuiran su capacidad entre las aplicaciones que seran probadas.
-A nivel de infraestructura contamos con cuentas de AWS con creditos educativos, en caso que se requiera, y maquinas virtuales en la universidad (No se ha definido especificaciones).
+Las horas que invertiremos para la ejecución del plan de pruebas es 20 horas semanales por desarrollador, se cuenta con un equipo de cuatro ingenieros, que distribuirán su capacidad entre las aplicaciones que serán probadas.
+A nivel de infraestructura contamos con cuentas de AWS con créditos educativos, en caso que se requiera, y maquinas virtuales en la universidad (No se ha definido especificaciones).
 
 
 ### 3.3 Objetivos del proceso de pruebas
