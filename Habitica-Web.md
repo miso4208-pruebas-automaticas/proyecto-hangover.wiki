@@ -17,15 +17,27 @@ Adicionar reconocimientos
 ## 3. Estrategia de pruebas
 ### 3.1 Descripción de la aplicación
 
-Habitica es una aplicación de seguimiento a tareas diarias catalogado como una app de productividad por medio de juego de roles.
+Habitica es una aplicación de seguimiento a tareas diarias catalogado como una app de productividad por medio de juego de roles. A nivel de arquitectura es cliente servidor, trabaja con NODE 10, express y NPM 6. El front esta construido en VUE.  
 
 ### 3.2 Contexto de ejecución del proceso de pruebas
+Las horas que invertiremos para la ejecucion del plan de pruebas es 20 horas semanales por desarrollador, se cuenta con un equipo de cuatro ingenieros, que distribuiran su capacidad entre las aplicaciones que seran probadas.
+A nivel de infraestructura contamos con cuentas de AWS con creditos educativos, en caso que se requiera, y servidores remotos en la universidad (No se ha definido especificaciones).
 
 
 ### 3.3 Objetivos del proceso de pruebas
 
+Inicialmente se busca:
+* Tener una aproximación funcional con la aplicación conociendo su uso e integración. 
+* Conocer la interfaz gráfica, identificando sus principales vulnerabilidades para dar un enfoque al plan de pruebas.
+* Realizar un proceso completo donde se validen las principales funcionalidades de la aplicación.
+ 
 ### 3.4 Funcionalidades a probar
+* Autenticación
+* Registro de usuarios
+* Administración de tareas: Registro, eliminar, editar
+* Administración de hábitos: Registro, eliminar, editar
 
 ### 3.5  Tipos y niveles de pruebas.
-* Pruebas de caja negra: Para conocer funcionalidades, entender integraciones.
+Se realizaran pruebas de integración y aceptación, estas ultimas teniendo en cuenta que para esta fase del proyecto realizaremos una aproximación a ala aplicación y su uso, el tipo es caja negra ya que se verificara el cumplimiento de requisitos funcionales, sin adentrar en la construcción y ejecución del código.
+
 ## 4. Arquitectura propuesta
