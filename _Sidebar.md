@@ -7,7 +7,7 @@
       * [Habitica Mobile](#habitica-mobile)
       * [Calendula](#calendula)
 
-[#home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
+[home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
 [sprint1]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Sprint-1
 [bitacora]:
 [habitica-web]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Web
