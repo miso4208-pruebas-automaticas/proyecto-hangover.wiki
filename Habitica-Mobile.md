@@ -19,10 +19,7 @@ Adicionar reconocimientos
 ## 3. Estrategia de pruebas
 ### 3.1 Descripción de la aplicación
 
-Aplicación que funciona como recordatorio para el seguimiento de toma de medicamentos.
-
-A nivel de arquitectura está construida en Kotlin versión 1.3.0, manejador de paquetes Gradle 3.2.1, integra pruebas unitarias con Mockito y usa android-tools. En su estructura principal cuenta con 15 paquetes y 
-12 contribuidores y 28 releases.
+Habitica es un programa de desarrollo de hábitos de código abierto que trata tu vida como un juego de rol. Sube de nivel a medida que tienes éxito, pierde HP cuando fallas, gana dinero para comprar armas y armaduras. Está relacionada con la aplicación nativa de Android.
 
 ### 3.2 Contexto de ejecución del proceso de pruebas
 
