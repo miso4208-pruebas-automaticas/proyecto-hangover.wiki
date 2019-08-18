@@ -42,3 +42,4 @@ Para esta fase de exploración de pruebas se cuenta con 4 Ingenieros y 12 horas 
 Las pruebas que se realizaran son exploratorias, de nivel aceptación en condiciones reales  y celulares personales.
 
 ## 4. Arquitectura propuesta
+En el microsprint 1 para pruebas E2E se usara ESPRESSO, que es un framework para pruebas de interfaz de usuarios en Android.
