@@ -1,11 +1,11 @@
 ## Proyecto
-* [Home](#home)
+* [Home](home)
   * [Bitacora](bitacora)
   * [Sprint 1](sprint1)
     * Microsprint 1
-      * [Habitica Web](#habitica-web)
-      * [Habitica Mobile](#habitica-mobile)
-      * [Calendula](#calendula)
+      * [Habitica Web](habitica-web)
+      * [Habitica Mobile](habitica-mobile)
+      * [Calendula](calendula)
 
 [home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
 [sprint1]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Sprint-1
