@@ -38,6 +38,6 @@ Inicialmente se busca:
 * Administración de hábitos: Registro, eliminar, editar
 
 ### 3.5  Tipos y niveles de pruebas.
-Se realizaran pruebas de integración y aceptación, estas ultimas teniendo en cuenta que para esta fase del proyecto realizaremos una aproximación a ala aplicación y su uso, el tipo es caja negra ya que se verificara el cumplimiento de requisitos funcionales, sin adentrar en la construcción y ejecución del código.
+Se realizaran pruebas de integración y aceptación, estas ultimas teniendo en cuenta que para esta fase del proyecto realizaremos una aproximación a la aplicación y su uso, el tipo es caja negra ya que se verificara el cumplimiento de requisitos funcionales, sin adentrar en la construcción y ejecución del código.
 
 ## 4. Arquitectura propuesta
