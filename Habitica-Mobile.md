@@ -1,44 +1,46 @@
 ## Dirección del repositorio: 
-https://github.com/miso4208-pruebas-automaticas/habitica-android
+https://github.com/miso4208-pruebas-automaticas/habitica-android.git
 ## 1. Explicación General de la Aplicación
+
 | Descripción |
 | --- |
 | Habitica es una aplicación de seguimiento a tareas diarias catalogado como una app de productividad por medio de juego de roles.
-Al registrar las tareas las convierte en un desafío donde las personas van ganando poderes por cumplir con sus tareas.
+Al registrar las tareas las convierte en un desafio donde las personas van ganando poderes por cumplir con sus tareas.
 La interacción es generada por medio de un avatar, que es privado, es decir otro usuario no tiene acceso a este.
-Existen desafíos y manejo de niveles a medida que se van superando tareas, haciendo que la interacción con la aplicación sea interesante y retadora. Al ser un juego de productividad permite el registro del avance diario, permitiendo su seguimiento en la aplicación web o móvil. |
-
+Existen desafios y manejo de niveles a medida que se van superando tareas, haciendo que la interaccion con la aplicación sea interesante y retadora. Al ser un juego de productividad permite el registro del avance diario, permitiendo su seguimiento en la aplicacion web o movil. |
 ## 2. Funcionalidades que hacen parte del Core y deben ser probadas
 | Funcionalidades |
 | --- |
-| Registro en la aplicación autenticación
-Creación de avatar.
-Registro CRUD de tareas (hábitos buenos y malos)| 
+| Registro en la aplicacion autenticacion
+Creacion de avatar.
+Registro CRUD de tareas (habitos buenos y malos)
 Adicionar reconocimientos
-
+Programación de tareas
+Gamification
+Social
+Shopify
+Mensajes| 
 ## 3. Estrategia de pruebas
 ### 3.1 Descripción de la aplicación
 
-Habitica es un programa de desarrollo de hábitos de código abierto que trata tu vida como un juego de rol. Sube de nivel a medida que tienes éxito, pierde HP cuando fallas, gana dinero para comprar armas y armaduras. Está relacionada con la aplicación nativa de Android.
+Habitica es una aplicación de seguimiento a tareas diarias catalogado como una app de productividad por medio de juego de roles. La arquitectura de esta aplicación es Kotlin que corre sobre la máquina virtual de JAVA, el proyecto está construido con Gradle como manejador de paquetes y Android-tools. El proyecto cuenta con 67 contribuidores.
 
 ### 3.2 Contexto de ejecución del proceso de pruebas
-
-Esta primera fase cuenta con 4 ingenieros con 12 horas semanales cada uno, en un sprint de tres semanas. Las pruebas se realizaran en dispositivos Android en versión 9 (PIE, liberada en Agosto de 2018) y versión 8 de 2017, equipos personales, marcas Huawei, Samsung, Xiomi, de 4 GB de memoria RAM.
-
+Para esta fase de exploración de pruebas se cuenta con 4 Ingenieros y 12 horas semanales cada uno, los recursos a nivel de equipos son a nivel general celulares Android, con 4 GB de RAM conectados a red 4G.
 ### 3.3 Objetivos del proceso de pruebas
-
-* Exploración de funcionalidades
-* Identificar posibles alarmas y servicios de la aplicación.
+* Entender el funcionamiento y servicios de la aplicación.
+* Identificar los puntos sensibles en sus funcionalidades.
+* Conocer la aplicación.
 
 ### 3.4 Funcionalidades a probar
+* Registro
 * Autenticación
-* Registro de usuarios
-* Administración de tareas: Registro, eliminar, editar
-* Administración de hábitos: Registro, eliminar, editar
+* Administración tareas y hábitos.
+* Seguimiento del proceso.
+* Alertas.
 
 ### 3.5  Tipos y niveles de pruebas.
-* Nivel:  Aceptación, Pruebas de caja negra: Para conocer funcionalidades, entender integraciones.
+Las pruebas que se realizaran son exploratorias, de nivel aceptación en condiciones reales  y celulares personales.
 
 ## 4. Arquitectura propuesta
-
-Inicialmente definimos usar APPIUM, ya que ofrece la posibilidad de realizar pruebas E2E , esta herramienta esta basada en Selenium.
+En el microsprint 1 para pruebas E2E se usara ESPRESSO, que es un framework para pruebas de interfaz de usuarios en Android.
