@@ -4,7 +4,7 @@
   * [Sprint 1](sprint1)
     * Microsprint 1
       * [Habitica Web](habitica-web)
-      * [Habitica Mobile](habitica-mobile)
+      * [Habitica Movil](habitica-mobile)
       * [Calendula](calendula)
 
 [home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
