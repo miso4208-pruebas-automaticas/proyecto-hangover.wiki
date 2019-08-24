@@ -6,6 +6,11 @@
       * [Habitica Web](habitica-web)
       * [Habitica Movil](habitica-mobile)
       * [Calendula](calendula)
+    * Microsprint 2
+      ### Estrategia de pruebas
+       * [Habitica Web](habitica-web-pruebas2)
+       * [Habitica Movil](habitica-mobile-pruebas2)
+       * [Calendula](calendula)
 
 [home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
 [sprint1]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Sprint-1
@@ -13,3 +18,5 @@
 [habitica-web]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Web
 [habitica-mobile]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Movil
 [calendula]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Calendula
+[habitica-web-pruebas2]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Web-pruebas2
+[habitica-mobile-pruebas2]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Movil-pruebas2
