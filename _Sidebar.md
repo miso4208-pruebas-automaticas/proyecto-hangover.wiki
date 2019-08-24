@@ -2,11 +2,11 @@
 * [Home](home)
   * [Bitacora](bitacora)
   * [Sprint 1](sprint1)
-    * Microsprint 1
+    ## Microsprint 1
       * [Habitica Web](habitica-web)
       * [Habitica Movil](habitica-mobile)
       * [Calendula](calendula)
-    * Microsprint 2
+    ## Microsprint 2
       ### Estrategia de pruebas
        * [Habitica Web](habitica-web-pruebas2)
        * [Habitica Movil](habitica-mobile-pruebas2)
