@@ -4,4 +4,5 @@
 |15.08.19 | Validación proyecto ||
 |17.08.19 | Creación Repositorios | Se eligen las aplicaciones en los que se va a trabajar el proyecto, se instalan y clona repositorio, ademas se valida arquitectura usada en cada proyecto y estructura|
 |17.08.19 | Creación Wiki, estrategia de pruebas | Se define nivel de pruebas, objetivos para armar la estrategia de pruebas teniendo en cuenta que la primera fase de microsprint es basada en una exploración de las aplicaciones escogidas |
-|21.08.19 | Se complementa estrategia de pruebas Habitica web |
+|21.08.19 | Se complementa estrategia de pruebas Habitica web |||
+|24.08.19| Se crean paginas de microsprint 2 con información de estrategia de pruebas habitica web y mobile|||
