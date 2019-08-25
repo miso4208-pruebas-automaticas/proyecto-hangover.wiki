@@ -30,8 +30,8 @@ A continuación se ilustra una vista a alto nivel de la arquitectura de la aplic
 
 **UIAutomator**, expone una serie de APIs que permiten crear pruebas de UI, que realizan interacciones en aplicaciones de usuario o de sistema.
 
-**Espresso**, es una framework de pruebas que permite ejecutar scripts que interaccionen con la UI, hace pruebas de tipo caja negra.
+**Espresso**, es un framework de pruebas que permite ejecutar scripts que interaccionen con la UI, hace pruebas de tipo caja negra.
 
-AWS Device Farm: Herramienta ofrecida por amazon que permite crear granjas virtuales de dispositivos para realizar las pruebas de forma mas eficiente.
+**AWS Device Farm**, herramienta ofrecida por amazon que permite crear granjas virtuales de dispositivos para realizar las pruebas de forma mas eficiente.
 
 
