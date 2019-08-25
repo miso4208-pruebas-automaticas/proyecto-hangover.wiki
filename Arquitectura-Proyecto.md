@@ -4,7 +4,7 @@ Utilizando los servicios en la nube que ofrece firebase, nos ahorramos tiempo en
 
 A continuación se ilustra una vista a alto nivel de la arquitectura de la aplicación:
 
-![Overview](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/images/arquitecturaAut.png)
+![Overview](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/arquitecturaAut.png)
 
 La aplicación del proyecto sera construida e Angular 8, la cual sera desplegada en Firebase donde se utilizaran algunos recursos como: 
 
