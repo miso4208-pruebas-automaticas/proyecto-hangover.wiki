@@ -22,8 +22,7 @@ Para las aplicaciones móviles, se tiene planeado implementar unos scripts de pr
 
 A continuación se ilustra una vista a alto nivel de la arquitectura de la aplicación:
 
-![Arquitectura Movil](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/Arquitectura%20movil.jpg)
-
+![ArquitecturaMovil](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/Arquitectura%20movil.jpg)
 **Selenium Webdriver**, permite enviar los Scripts de prueba al servidor de appium a través del protocolo JSON Wire
 
 **Appium**, es un framework de automatización de pruebas que permit probar aplicaciones nativas, móviles e híbridas tanto para iOS y Android utilizando el protocolo WebDriver, es decir, la API de Selenium.
