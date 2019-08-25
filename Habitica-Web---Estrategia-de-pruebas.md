@@ -24,4 +24,15 @@ Entendiendo su funcionamiento e integración, conociendo su interfaz gráfica, l
 * Administración de hábitos: Registro, eliminar, editar
 
 ### 1.5  Tipos y niveles de pruebas.
+Pruebas de unidad:
+En la revisión de los repositorios se encuentra ya definidas pruebas unitarias sobre: API, common y client. Ya con la definición existente de pruebas se define realizar prueba unitarias de autenticación, administración de tareas y habitos.
+
+Pruebas de integración: 
+Pruebas E2E: 
+ * Record and replay: Para la grabación de estos escenarios se define realizarlos con SELENIUM.
+ * API: La programación de estas pruebas se realizara con Protractor.
+
+![selenium](https://www.dataart.com.ar/media/2894872/1.png)
+          (Selenium, tomado DartArt)
+
 Se realizaran pruebas de integración y aceptación, estas ultimas teniendo en cuenta que para esta fase del proyecto realizaremos una aproximación a la aplicación y su uso, el tipo es caja negra ya que se verificara el cumplimiento de requisitos funcionales, sin adentrar en la construcción y ejecución del código.
