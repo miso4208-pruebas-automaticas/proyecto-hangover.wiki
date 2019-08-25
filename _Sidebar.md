@@ -8,7 +8,7 @@
       * [Habitica Movil](habitica-mobile)
       * [Calendula](calendula)
     ## Microsprint 2
-      ### Arquitectura Proyecto
+      ### Arquitectura de Proyecto
        * [Arquitectura](Arquitectura-Proyecto)
        * [Atributos de Calidad](Atributos-de-calidad)
       ### Estrategia de pruebas
