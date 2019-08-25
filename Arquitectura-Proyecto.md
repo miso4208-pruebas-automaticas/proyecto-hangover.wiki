@@ -32,6 +32,6 @@ A continuación se ilustra una vista a alto nivel de la arquitectura de la aplic
 
 **Espresso**, es un framework de pruebas que permite ejecutar scripts que interaccionen con la UI, hace pruebas de tipo caja negra.
 
-**AWS Device Farm**, herramienta ofrecida por amazon que permite crear granjas virtuales de dispositivos para realizar las pruebas de forma mas eficiente.
+**AWS Device Farm**, herramienta ofrecida por Amazon Web Services que permite crear granjas virtuales de dispositivos para realizar las pruebas de forma mas eficiente.
 
 
