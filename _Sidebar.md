@@ -8,6 +8,8 @@
       * [Habitica Movil](habitica-mobile)
       * [Calendula](calendula)
     ## Microsprint 2
+      ### Arquitectura Proyecto
+       * [Arquitectura](arquitectura-proy)
       ### Estrategia de pruebas
        * [Habitica Web](habitica-web-pruebas2)
        * [Habitica Movil](habitica-mobile-pruebas2)
@@ -21,3 +23,4 @@
 [calendula]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Calendula
 [habitica-web-pruebas2]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Web--Estrategia-de-pruebas
 [habitica-mobile-pruebas2]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Movil
+[arquitectura-proy]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Arquitectura-Proyecto
