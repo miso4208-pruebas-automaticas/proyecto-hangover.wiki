@@ -14,4 +14,21 @@ La aplicación del proyecto sera construida e Angular 8, la cual sera desplegada
 
 **Hosting**, finalmente usaremos el servicio de hosting para desplegar la aplicación y tener acceso desde cualquier navegador.
 
-Finalmente contara con un service worker el cual permitira mantener el contenido estatico en cache permitiendo tener mejores tiempos de respuesta en ejecución.
+Finalmente contara con un service worker el cual permitirá mantener el contenido estático en cache permitiendo tener mejores tiempos de respuesta en ejecución.
+
+## Arquitectura para probar aplicaciones móviles
+
+Para las aplicaciones móviles, se tiene planeado implementar unos scripts de pruebas que van a interactuar con la aplicación bajo pruebas a través de distintas herramientas.
+
+
+**Selenium Webdriver**, permite enviar los Scripts de prueba al servidor de appium a través del protocolo JSON Wire
+
+**Appium**, es un framework de automatización de pruebas que permit probar aplicaciones nativas, móviles e híbridas tanto para iOS y Android utilizando el protocolo WebDriver, es decir, la API de Selenium.
+
+**UIAutomator**, expone una serie de APIs que permiten crear pruebas de UI, que realizan interacciones en aplicaciones de usuario o de sistema.
+
+**Espresso**, es una framework de pruebas que permite ejecutar scripts que interaccionen con la UI, hace pruebas de tipo caja negra.
+
+AWS Device Farm: Herramienta ofrecida por amazon que permite crear granjas virtuales de dispositivos para realizar las pruebas de forma mas eficiente.
+
+
