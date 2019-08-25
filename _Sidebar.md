@@ -10,6 +10,7 @@
     ## Microsprint 2
       ### Arquitectura Proyecto
        * [Arquitectura](Arquitectura-Proyecto)
+       * [Atributos de Calidad](Atributos-de-calidad)
       ### Estrategia de pruebas
        * [Habitica Web](Habitica-Web---Estrategia-de-pruebas)
        * [Habitica Movil](Habitica-Mobile--Estrategia-de-pruebas)
@@ -24,3 +25,4 @@
 [Habitica-Web---Estrategia-de-pruebas]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Web---Estrategia-de-pruebas
 [Habitica-Mobile--Estrategia-de-pruebas]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Mobile--Estrategia-de-pruebas
 [Arquitectura-Proyecto]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Arquitectura-Proyecto
+[Atributos-de-calidad]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Atributos-de-calidad
