@@ -12,7 +12,7 @@
        * [Arquitectura](Arquitectura-Proyecto)
       ### Estrategia de pruebas
        * [Habitica Web](Habitica-Web---Estrategia-de-pruebas)
-       * [Habitica Movil](habitica-mobile-pruebas2)
+       * [Habitica Movil](Habitica-Mobile--Estrategia-de-pruebas)
        * [Calendula](calendula)
 
 [home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
@@ -22,5 +22,5 @@
 [habitica-mobile]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Movil
 [calendula]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Calendula
 [Habitica-Web---Estrategia-de-pruebas]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Web---Estrategia-de-pruebas
-[habitica-mobile-pruebas2]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Movil
+[Habitica-Mobile--Estrategia-de-pruebas]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Mobile--Estrategia-de-pruebas
 [Arquitectura-Proyecto]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Arquitectura-Proyecto
