@@ -6,3 +6,4 @@
 |17.08.19 | Creación Wiki, estrategia de pruebas | Se define nivel de pruebas, objetivos para armar la estrategia de pruebas teniendo en cuenta que la primera fase de microsprint es basada en una exploración de las aplicaciones escogidas |
 |21.08.19 | Se complementa estrategia de pruebas Habitica web |||
 |24.08.19| Se crean paginas de microsprint 2 con información de estrategia de pruebas habitica web y mobile|||
+|25.08.19| Arquitectura del proyecto | Se realiza el diseño de la arquitectura del proyecto, donde se definen los atributos de calidad mas importantes y se describe la arquitectura en detalle. |
