@@ -13,3 +13,5 @@ La aplicación del proyecto sera construida e Angular 8, la cual sera desplegada
 **Autenticación**, esta utilidad nos permite mantener diferentes usuarios autenticados con para poder manejar diferentes perfiles de pruebas y mantener los resultados de las mismas mas organizados y seguros.
 
 **Hosting**, finalmente usaremos el servicio de hosting para desplegar la aplicación y tener acceso desde cualquier navegador.
+
+Finalmente contara con un service worker el cual permitira mantener el contenido estatico en cache permitiendo tener mejores tiempos de respuesta en ejecución.
