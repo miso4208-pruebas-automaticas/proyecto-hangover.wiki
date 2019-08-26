@@ -10,7 +10,7 @@ Para esta fase de exploración de pruebas se cuenta con 4 Ingenieros y 12 horas 
 ### 1.3 Objetivos del proceso de pruebas
 * Entender el funcionamiento y servicios de la aplicación.
 * Identificar los puntos sensibles en sus funcionalidades.
-* Conocer la aplicación.
+* Conocer a fondo la aplicación.
 
 ### 1.4 Funcionalidades a probar
 
