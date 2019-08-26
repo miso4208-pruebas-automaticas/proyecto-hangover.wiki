@@ -16,11 +16,11 @@ Para esta fase de exploración de pruebas se cuenta con 4 Ingenieros y 12 horas 
 
 Las funcionalidades que se identificaron fueron:
 * Registro de pacientes. 
-* Autenticación.
 * Registro de Medicamentos.
 * Rutina de Medicamentos.
 * Pautas de usuario. 
 * Alertas.
+
 ### 1.5 Tipos y niveles de pruebas.
 
 Las pruebas iniciales que se realizaron fueron exploratorias, de nivel aceptación en condiciones reales y celulares personales, se uso android Huawei P20 lite, memoria de 32GB y 4GB de ram. Se realizara pruebas de caja blanca: unidad e integración para validar los componentes de la aplicación. Pruebas E2E con Espresso, teniendo en cuenta que está aplicación está desarrollada en Android. 
