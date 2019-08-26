@@ -33,4 +33,4 @@ Se realizara también pruebas de integración, y pruebas E2E:
 ![selenium](https://www.dataart.com.ar/media/2894872/1.png)
           (Selenium, tomado DartArt)
 
-`![habitica](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/habiticaweb.PNG)`
+![habitica](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/habiticaweb.PNG)
