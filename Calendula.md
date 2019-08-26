@@ -13,6 +13,7 @@ Para esta fase de exploración de pruebas se cuenta con 4 Ingenieros y 12 horas 
 * Conocer la aplicación.
 
 ### 1.4 Funcionalidades a probar
+
 Las funcionalidades que se identificaron fueron:
 * Registro de pacientes. 
 * Autenticación.
@@ -20,32 +21,6 @@ Las funcionalidades que se identificaron fueron:
 * Rutina de Medicamentos.
 * Pautas de usuario. 
 * Alertas.
+### 1.5 Tipos y niveles de pruebas.
 
-
-
-Aplicación que funciona como recordatorio para el seguimiento de toma de medicamentos.
-
-A nivel de arquitectura está construida en Kotlin versión 1.3.0, manejador de paquetes Gradle 3.2.1, integra pruebas unitarias con Mockito y usa android-tools. En su estructura principal cuenta con 15 paquetes y 
-12 contribuidores y 28 releases.
-
-### 3.2 Contexto de ejecución del proceso de pruebas
-
-Esta primera fase cuenta con 4 ingenieros con 12 horas semanales cada uno, en un sprint de tres semanas. Las pruebas se realizaran en dispositivos Android en versión 9 (PIE, liberada en Agosto de 2018) y versión 8 de 2017, equipos personales, marcas Huawei, Samsung, Xiomi, de 4 GB de memoria RAM.
-
-### 3.3 Objetivos del proceso de pruebas
-
-* Exploración de funcionalidades
-* Identificar posibles alarmas y servicios de la aplicación.
-
-### 3.4 Funcionalidades a probar
-* Registro de paciente
-* Registro de medicamentos
-* Recordatorio
-* Notificaciones simultaneas
-
-### 3.5  Tipos y niveles de pruebas.
-* Nivel:  Aceptación, Pruebas de caja negra: Para conocer funcionalidades, entender integraciones.
-
-## 4. Arquitectura propuesta
-
-Inicialmente definimos usar APPIUM, ya que ofrece la posibilidad de realizar pruebas E2E , esta herramienta esta basada en Selenium.
+Las pruebas iniciales que se realizaron fueron exploratorias, de nivel aceptación en condiciones reales y celulares personales, se uso android Huawei P20 lite, memoria de 32GB y 4GB de ram. Se realizara pruebas de caja blanca: unidad e integración para validar los componentes de la aplicación. Pruebas E2E con Espresso, teniendo en cuenta que está aplicación está desarrollada en Android. 
