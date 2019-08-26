@@ -19,4 +19,5 @@ Las funcionalidades que se identificaron fueron:
 * Alertas.
 
 ### 1.5  Tipos y niveles de pruebas.
-Las pruebas iniciales que sse realizaron fueron  exploratorias, de nivel aceptación en condiciones reales  y celulares personales, se uso android Huawei P9 PLUS, memoria de 32GB y 4GB de ram.
+Las pruebas iniciales que se realizaron fueron  exploratorias, de nivel aceptación en condiciones reales  y celulares personales, se uso android Huawei P9 PLUS, memoria de 32GB y 4GB de ram.
+Se realizara pruebas de caja blanca: unidad e integración para validar los componentes de la aplicación.  Pruebas E2E con Espresso, teniendo en cuenta que está aplicación está desarrollada en Android
