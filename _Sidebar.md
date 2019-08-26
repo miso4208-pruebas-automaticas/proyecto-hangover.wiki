@@ -14,7 +14,7 @@
       ### Estrategia de pruebas
        * [Habitica Web](Habitica-Web---Estrategia-de-pruebas)
        * [Habitica Movil](Habitica-Mobile--Estrategia-de-pruebas)
-       * [Calendula](calendula)
+       * [Calendula](Calendula-Estrategia-de-pruebas)
 
 [home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
 [sprint1]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Sprint-1
