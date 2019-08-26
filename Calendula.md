@@ -15,21 +15,13 @@ Para esta fase de exploración de pruebas se cuenta con 4 Ingenieros y 12 horas 
 ### 1.4 Funcionalidades a probar
 Las funcionalidades que se identificaron fueron:
 * Registro de pacientes. 
-* Autenticación
-* Administración tareas y hábitos.
-* Registro de medicamentos. 
+* Autenticación.
+* Registro de Medicamentos.
+* Rutina de Medicamentos.
+* Pautas de usuario. 
 * Alertas.
 
-La aplicación permite el registro de varias personas, es decir llevar la rutina de medicamentos de varios pacientes.
-La aplicación no cuenta con modulo de autenticación, ni registro.|
-## 2. Funcionalidades que hacen parte del Core y deben ser probadas
-| Funcionalidades |
-| --- |
-| Registro de medicamentos
-Alertas
-Listar rutinas| 
-## 3. Estrategia de pruebas
-### 3.1 Descripción de la aplicación
+
 
 Aplicación que funciona como recordatorio para el seguimiento de toma de medicamentos.
 
