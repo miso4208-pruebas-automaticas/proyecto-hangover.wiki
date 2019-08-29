@@ -6,7 +6,8 @@ https://github.com/miso4208-pruebas-automaticas/calendula.git
 Es una aplicación desarrollada por el Centro Singular de investigación en Tecnologías de la información de la universidad de Santiago de Compostela, funciona como recordatorio para el seguimiento de toma de medicamentos, ademas de generar el recordatorio, el valor agregado que tiene es la posibilidad de crear rutinas y crear descansos o excepciones a ciertas fechas y medicamentos.
 Calendula permite agrupar automaticamente si se cruzan alarmas en una sola, identificando al usuario todos los medicamentos que debe ingerir.
 
-La aplicación permite el registro de varias personas, es decir llevar la rutina de medicamentos de varios pacientes.
+La aplicación permite el registro de varias personas, es decir llevar la rutina de medicamentos de varios pacientes. Y es de destacar que no requiere autenticación, facilitando su uso.
+
 Cuenta con las siguientes opciones:
 * Botiquín:
 Donde se puede tener el control de los medicamentos que se quieren manejar por paciente, se registran medicamentos accediendo a una base de datos con la que cuenta la aplicación.
@@ -19,6 +20,16 @@ Corresponden a hábitos del paciente como desayuno, cena, onces. Las rutinas cua
 
 * Recordatorios: 
 Genera las alertas para recordar la toma de medicamentos.
+
+## Sobre la aplicación:
+### Versión: Está aplicación para su correcto funcionamiento requiere minimo Android 4.1, Jelly Bean (API level 16).
+### Instalación:
+Para la instalación se requiere tener el ANDROID SDK
+Android SDK Build-Tools 27.0.3
+Ademas usar gradle para el manejo de dependencias. El proyecto ya cuenta con un wrapper instalado version 4.3.
+
+
+ 
 ## 2. Funcionalidades que hacen parte del Core y deben ser probadas
 | Funcionalidades |
 | --- |
