@@ -22,29 +22,57 @@ Corresponden a hábitos del paciente como desayuno, cena, onces. Las rutinas cua
 Genera las alertas para recordar la toma de medicamentos.
 
 ## Sobre la aplicación:
+
 ### Versión: 
 Está aplicación para su correcto funcionamiento requiere minimo Android 4.1, Jelly Bean (API level 16).
+
+### Seguridad:
+En cuanto a la seguridad la aplicación no cuenta con autenticación, pero tiene una opción de privacidad, en está opción permite configurar un bloqueo para la app el cual es un PIN de 4 dígitos, indicando frecuencia de bloqueo y permitiendo habilitar el desbloqueo por huella.
+Otra funcionalidad que tiene en cuanto a privacidad es la habilitación de ventana segura, lo que impide captura de pantallas.
+
+### Notificaciones
+En cuanto a notificaciones la aplicación permite configurar el tono, si se quiere vibración y definir cada cuanto se quiere repetir la alarma. Otra notificación importante es en caso que se agoten los medicamentos en ciertos rangos de tiempo.
+
 ### Instalación:
 Para la instalación se requiere tener el ANDROID SDK
 Android SDK Build-Tools 27.0.3
-Ademas usar gradle para el manejo de dependencias. El proyecto ya cuenta con un wrapper instalado version 4.3.
+Ademas usar gradle para el manejo de dependencias. El proyecto ya cuenta con un wrapper instalado version 4.6.
 
 
  
 ## 2. Funcionalidades que hacen parte del Core y deben ser probadas
 | Funcionalidades |
 | --- |
-| Registro de medicamentos
+| Botiquín -> Registro de medicamentos
+Registro de pacientes
 Alertas
-Botiquín -> Registro de medicamentos
-Listar rutinas| 
+Crear rutinas
+Crear pautas| 
+
 ## 3. Estrategia de pruebas
 ### 3.1 Descripción de la aplicación
 Aplicación que funciona como recordatorio para el seguimiento de toma de medicamentos.
-A nivel de arquitectura está construida en Kotlin versión 1.3.0, manejador de paquetes Gradle 3.2.1, integra pruebas unitarias con Mockito y usa android-tools. En su estructura principal cuenta con 15 paquetes y 
+A nivel de arquitectura está construida en Kotlin versión 1.3.0, manejador de paquetes Gradle, wrapper 4.6, integra pruebas unitarias con Mockito y usa android-tools. En su estructura principal cuenta con 15 paquetes y 
 12 contribuidores y 28 releases.
+
 ### 3.2 Contexto de ejecución del proceso de pruebas
-Esta primera fase cuenta con 4 ingenieros con 12 horas semanales cada uno, en un sprint de tres semanas. Las pruebas se realizaran en dispositivos Android en versión 9 (PIE, liberada en Agosto de 2018) y versión 8 de 2017, equipos personales, marcas Huawei, Samsung, Xiomi, de 4 GB de memoria RAM.
+
+| Ingeniero | Tiempo dedicación Semanal |
+| --- | --- |
+| Adriana Bonilla | 4 |
+| Alejandro Martinez | 4 |
+| Alex Romero | 4 | 
+| Leonardo Valbuena | 4 |
+
+Se cuenta con 4 ingenieros con 12 horas semanales cada uno, pero el tiempo que se estima para estas pruebas teniendo en cuenta la dedicación en las otras aplicaciones y otros trabajos de la materia es de 4 horas semanales. Las pruebas se realizaran en dispositivos Android en versión 9 (PIE, liberada en Agosto de 2018) y versión 8 de 2017, equipos personales, marcas Huawei, Samsung, Xiomi, de 4 GB de memoria RAM. En cuanto a computadores se cuenta con:
+
+| Ingeniero | Especificación Equipo |
+| --- | --- |
+| Adriana Bonilla | Asus 1 TB, 8 RAM |
+| Alejandro Martinez | |
+| Alex Romero |  |
+| Leonardo Valbuena |  |
+
 ### 3.3 Objetivos del proceso de pruebas
 * Exploración de funcionalidades
 * Identificar posibles alarmas y servicios de la aplicación.
