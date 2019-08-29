@@ -15,6 +15,14 @@
        * [Habitica Web](Habitica-Web---Estrategia-de-pruebas)
        * [Habitica Movil](Habitica-Mobile--Estrategia-de-pruebas)
        * [Calendula](Calendula-Estrategia-de-pruebas)
+     ## REPORTE: Sprint 1
+      ### Arquitectura de Proyecto
+       * [Arquitectura](Arquitectura-Proyecto)
+       * [Atributos de Calidad](Atributos-de-calidad)
+      ### Estrategia de pruebas
+       * [Habitica Web](Habitica-Web---Estrategia-de-pruebas)
+       * [Habitica Movil](Habitica-Mobile--Estrategia-de-pruebas)
+       * [Calendula](Calendula-Estrategia-de-pruebas)
 
 [home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
 [sprint1]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Sprint-1
