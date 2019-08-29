@@ -48,38 +48,3 @@ Registro de pacientes
 Alertas
 Crear rutinas
 Crear pautas| 
-
-## 3. Estrategia de pruebas
-### 3.1 Descripción de la aplicación
-Aplicación que funciona como recordatorio para el seguimiento de toma de medicamentos.
-A nivel de arquitectura está construida en Kotlin versión 1.3.0, manejador de paquetes Gradle, wrapper 4.6, integra pruebas unitarias con Mockito y usa android-tools. En su estructura principal cuenta con 15 paquetes y 
-12 contribuidores y 28 releases.
-
-### 3.2 Contexto de ejecución del proceso de pruebas
-
-| Ingeniero | Tiempo dedicación Semanal |
-| --- | --- |
-| Adriana Bonilla | 4 |
-| Alejandro Martinez | 4 |
-| Alex Romero | 4 | 
-| Leonardo Valbuena | 4 |
-
-Se cuenta con 4 ingenieros con 12 horas semanales cada uno, pero el tiempo que se estima para estas pruebas teniendo en cuenta la dedicación en las otras aplicaciones y otros trabajos de la materia es de 4 horas semanales. Las pruebas se realizaran en dispositivos Android en versión 9 (PIE, liberada en Agosto de 2018) y versión 8 de 2017, equipos personales, marcas Huawei, Samsung, Xiomi, de 4 GB de memoria RAM. En cuanto a computadores se cuenta con:
-
-| Ingeniero | Especificación Equipo |
-| --- | --- |
-| Adriana Bonilla | Asus Core i7 2,8 ghz, 1 TB, 8 RAM |
-| Alejandro Martinez | Dell core i7 de 2,8 ghz y 16 gb de ram |
-| Alex Romero |  |
-| Leonardo Valbuena |  |
-
-### 3.3 Objetivos del proceso de pruebas
-* Exploración de funcionalidades
-* Identificar posibles alarmas y servicios de la aplicación.
-### 3.4 Funcionalidades a probar
-* Registro de paciente
-* Registro de medicamentos
-* Recordatorio
-* Notificaciones simultaneas
-### 3.5  Tipos y niveles de pruebas.
-* Nivel:  Aceptación, Pruebas de caja negra: Para conocer funcionalidades, entender integraciones.
