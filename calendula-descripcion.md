@@ -71,3 +71,15 @@ Se cuenta con 4 ingenieros con 12 horas semanales cada uno, pero el tiempo que s
 | Alex Romero | msi ge72 apache pro i7 2.8 ghz 16gb de ram | Huawei P20 lite 4 gb de ram y 32 gb |
 | Leonardo Valbuena | MacBook Pro core i7 16 ram | IPhone 7 32gb | 
 
+### Flujos:
+## Pacientes:
+![pacientes](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/calendula_flow.png)
+
+## Botiquín:
+![botiquin](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/botiquin.png)
+
+## Rutinas:
+![rutinas](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/rutinas.png)
+
+## Pautas:
+![pautas](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/pautas.png)
