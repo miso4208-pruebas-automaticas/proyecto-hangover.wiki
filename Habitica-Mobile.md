@@ -44,3 +44,7 @@ Las pruebas que se realizaran son exploratorias, de nivel aceptación en condici
 
 ## 4. Arquitectura propuesta
 En el microsprint 1 para pruebas E2E se usara ESPRESSO, que es un framework para pruebas de interfaz de usuarios en Android.
+
+## 5. Flujo de pantallas
+
+![FlujoHabiticaMovil](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/FlujoHabiticaMovil.jpg)
