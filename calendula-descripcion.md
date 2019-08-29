@@ -92,6 +92,7 @@ Se cuenta con 4 ingenieros con 12 horas semanales cada uno, pero el tiempo que s
 
 ![paciente](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/flujos/personas.png)
 
+## Diagrama secuencia: Pacientes:
 ![pacientes](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/calendula_flow.png)
 
 
@@ -99,16 +100,22 @@ Se cuenta con 4 ingenieros con 12 horas semanales cada uno, pero el tiempo que s
 
 ![botiquin](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/flujos/medicamentos.png)
 
+## Diagrama secuencia: Botiquín
+
 ![botiquin](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/botiquin.png)
 
 ## Rutinas:
 
 ![rutinas](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/flujos/rutinas.png)
 
+## Diagrama secuencia: Rutinas
+
 ![rutinas](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/rutinas.png)
 
 ## Pautas:
 
 ![pautas](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/flujos/pautas.png)
+
+## Diagrama secuencia: Pautas
 
 ![pautas](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/pautas.png)
