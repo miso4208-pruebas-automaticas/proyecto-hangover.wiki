@@ -15,9 +15,9 @@ Las siguientes son las tecnologias utilizadas por habitica en su parte web:
 ### Front
 | Tecnología | Descripción |
 | --- | --- |
-|Oreja | |
-|SCSS (SASS)||
-|Vue.js||
+|Bootstrap |Bootstrap es un kit de herramientas de código abierto para desarrollar con HTML, CSS y JS. |
+|SCSS (SASS)|Es un procesador de hojas de estilos CSS en tiempo real,|
+|Vue.js|Es un Framework progresivo, es decir, es un Framework que sirve para consumir interfaz del usuario.|
 
 ### Pruebas
 | Tecnología | Descripción |
