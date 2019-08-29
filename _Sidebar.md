@@ -16,6 +16,10 @@
        * [Habitica Movil](Habitica-Mobile--Estrategia-de-pruebas)
        * [Calendula](Calendula-Estrategia-de-pruebas)
      ## REPORTE: Sprint 1
+      ### Descripción de las aplicaciones
+      * [Habitica Web](habitica-web-descripcion)
+      * [Habitica Movil](habitica-mobile-descripcion)
+      * [Calendula](calendula-descripcion)
       ### Arquitectura de Proyecto
        * [Arquitectura](Arquitectura-Proyecto)
        * [Atributos de Calidad](Atributos-de-calidad)
