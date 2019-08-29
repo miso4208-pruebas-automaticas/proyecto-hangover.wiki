@@ -83,5 +83,3 @@ Se cuenta con 4 ingenieros con 12 horas semanales cada uno, pero el tiempo que s
 * Notificaciones simultaneas
 ### 3.5  Tipos y niveles de pruebas.
 * Nivel:  Aceptación, Pruebas de caja negra: Para conocer funcionalidades, entender integraciones.
-## 4. Arquitectura propuesta
-Inicialmente definimos usar APPIUM, ya que ofrece la posibilidad de realizar pruebas E2E , esta herramienta esta basada en Selenium.
