@@ -68,8 +68,8 @@ Se cuenta con 4 ingenieros con 12 horas semanales cada uno, pero el tiempo que s
 
 | Ingeniero | Especificación Equipo |
 | --- | --- |
-| Adriana Bonilla | Asus 1 TB, 8 RAM |
-| Alejandro Martinez | |
+| Adriana Bonilla | Asus Core i7 2,8 ghz, 1 TB, 8 RAM |
+| Alejandro Martinez | Dell core i7 de 2,8 ghz y 16 gb de ram |
 | Alex Romero |  |
 | Leonardo Valbuena |  |
 
