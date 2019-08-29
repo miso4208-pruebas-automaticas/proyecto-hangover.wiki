@@ -22,7 +22,8 @@ Corresponden a hábitos del paciente como desayuno, cena, onces. Las rutinas cua
 Genera las alertas para recordar la toma de medicamentos.
 
 ## Sobre la aplicación:
-### Versión: Está aplicación para su correcto funcionamiento requiere minimo Android 4.1, Jelly Bean (API level 16).
+### Versión: 
+Está aplicación para su correcto funcionamiento requiere minimo Android 4.1, Jelly Bean (API level 16).
 ### Instalación:
 Para la instalación se requiere tener el ANDROID SDK
 Android SDK Build-Tools 27.0.3
