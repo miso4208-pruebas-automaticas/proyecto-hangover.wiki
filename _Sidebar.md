@@ -34,6 +34,7 @@
 [habitica-web]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Web
 [habitica-mobile]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Movil
 [calendula]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Calendula
+[habitica-web-descripcion]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Web-Descripci%C3%B3n
 [Habitica-Web---Estrategia-de-pruebas]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Web---Estrategia-de-pruebas
 [Habitica-Mobile--Estrategia-de-pruebas]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Mobile--Estrategia-de-pruebas
 [Arquitectura-Proyecto]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Arquitectura-Proyecto
