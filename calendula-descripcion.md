@@ -38,8 +38,18 @@ Para la instalación se requiere tener el ANDROID SDK
 Android SDK Build-Tools 27.0.3
 Ademas usar gradle para el manejo de dependencias. El proyecto ya cuenta con un wrapper instalado version 4.6.
 
+### Modulos
 
+El repositorio cuenta con 16 paquetes, uno de utilidades en Klotin, gradle
+
+![modulo](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/modulos.png)
  
+### Test unitarios
+
+El repositorio cuenta con test unitarios solo para 3 modulos.
+
+![test](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/test.png)
+
 ## 2. Funcionalidades que hacen parte del Core y deben ser probadas
 | Funcionalidades |
 | --- |
