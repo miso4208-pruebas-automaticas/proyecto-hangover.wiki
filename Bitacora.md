@@ -8,3 +8,5 @@
 |24.08.19| Se crean paginas de microsprint 2 con información de estrategia de pruebas habitica web y mobile|||
 |25.08.19| Arquitectura del proyecto | Se realiza el diseño de la arquitectura del proyecto, donde se definen los atributos de calidad mas importantes y se describe la arquitectura en detalle. |
 |25.08.19| Video Sprint 1 | Se realiza video con los avances del proyecto hechos durante los 2 microsprints, link: https://youtu.be/-Qu-PAF_ViE |
+|28.08.19 | Información Resultado Sprint 1 | Se complementa descripcion Calendula |
+|29.08.19 | Información Resultado Sprint 1 | Se complementa informacion Calendula, instalación,evidencia de pruebas |
