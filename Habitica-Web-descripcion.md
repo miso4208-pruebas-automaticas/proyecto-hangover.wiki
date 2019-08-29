@@ -4,13 +4,13 @@ Las siguientes son las tecnologias utilizadas por habitica en su parte web:
 ### Back
 | Tecnología | Descripción |
 | --- | --- |
-|ExpressJS | |
-|Node.js||
-|MongoDB||
-|monje|Se utiliza para scripts de actualización de base de datos únicos ("migraciones")|
-|Trago||
-|Git||
-|ESLint||
+|ExpressJS |Express es una infraestructura de aplicaciones web Node.js  |
+|Node.js|Es un entorno de ejecución para JavaScript construido con el motor de JavaScript V8 de Chrome.|
+|MongoDB|Es una base de datos orientada a documentos. Esto quiere decir que en lugar de guardar los datos en registros, guarda los datos en documentos.|
+|monk|Se utiliza para scripts de actualización de base de datos únicos ("migraciones")|
+|Gulp|Es una herramienta, en forma de script en NodeJS, que te ayuda a automatizar tareas comunes en el desarrollo de una aplicación|
+|Git|Repositorio de código fuente|
+|ESLint|Es un linter de código JavaScript. Su función es analizar el código de nuestra aplicación, detectar problemas en por medio de patrones y si esta a su alcance resolverlos él mismo.|
 
 ### Front
 | Tecnología | Descripción |
