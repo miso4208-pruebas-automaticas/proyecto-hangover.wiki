@@ -22,8 +22,8 @@ Las siguientes son las tecnologias utilizadas por habitica en su parte web:
 ### Pruebas
 | Tecnología | Descripción |
 | --- | --- |
-|Karma| |
-|Moca||
+|Karma|karma js es un test runner, un lanzador de test, desarrollado por el equipo de angular, que nos permite automatizar algunas tareas de los frames de tests, como jasmine. |
+|Mocha|Es un framework de pruebas de JavaScript que se ejecuta en Node.js|
 |Travis CI|Se utiliza para ejecutar todas las pruebas para cada solicitud de extracción e informar los resultados.|
 
 # Flujos de las funcionalidades a probar
