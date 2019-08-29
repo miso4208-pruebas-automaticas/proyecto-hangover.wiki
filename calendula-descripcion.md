@@ -30,6 +30,8 @@ Está aplicación para su correcto funcionamiento requiere minimo Android 4.1, J
 En cuanto a la seguridad la aplicación no cuenta con autenticación, pero tiene una opción de privacidad, en está opción permite configurar un bloqueo para la app el cual es un PIN de 4 dígitos, indicando frecuencia de bloqueo y permitiendo habilitar el desbloqueo por huella.
 Otra funcionalidad que tiene en cuanto a privacidad es la habilitación de ventana segura, lo que impide captura de pantallas.
 
+![seguridad](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/flujos/privacidad.jpeg)
+
 ### Notificaciones
 En cuanto a notificaciones la aplicación permite configurar el tono, si se quiere vibración y definir cada cuanto se quiere repetir la alarma. Otra notificación importante es en caso que se agoten los medicamentos en ciertos rangos de tiempo.
 
@@ -82,14 +84,31 @@ Se cuenta con 4 ingenieros con 12 horas semanales cada uno, pero el tiempo que s
 | Leonardo Valbuena | MacBook Pro core i7 16 ram | IPhone 7 32gb | 
 
 ### Flujos:
+
+## Inicial:
+![inicial](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/flujos/inicial.png)
+
 ## Pacientes:
+
+![paciente](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/flujos/personas.png)
+
 ![pacientes](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/calendula_flow.png)
 
+
 ## Botiquín:
+
+![botiquin](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/flujos/medicamentos.png)
+
 ![botiquin](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/botiquin.png)
 
 ## Rutinas:
+
+![rutinas](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/flujos/rutinas.png)
+
 ![rutinas](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/rutinas.png)
 
 ## Pautas:
+
+![pautas](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/flujos/pautas.png)
+
 ![pautas](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/pautas.png)
