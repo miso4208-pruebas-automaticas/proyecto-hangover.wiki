@@ -26,13 +26,15 @@ Ademas usar gradle para el manejo de dependencias. El proyecto ya cuenta con un 
 
 ### Modulos
 
-El repositorio cuenta con 16 paquetes, uno de utilidades en Klotin, gradle
+El repositorio cuenta con 17 paquetes, uno de utilidades en Klotin, gradle
 
-![modulo](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/modulos.png)
- 
+![Modulos](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/ModulosHabitica.png) 
+
 ### Test unitarios
 
 El repositorio cuenta con pruebas unitarias sobre el modulo API, los datos, algunos Helpers, entre otros haciendo uso de robolectric.
+
+![TestsHabitica](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/TestsHabitica.png)
 
 ## 2. Funcionalidades que hacen parte del Core y deben ser probadas
 | Funcionalidades |
@@ -46,6 +48,7 @@ Gamification
 Social
 Shopify
 Mensajes| 
+
 ## 3. Estrategia de pruebas
 ### 3.1 Descripción de la aplicación
 
