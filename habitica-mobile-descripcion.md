@@ -78,3 +78,6 @@ En el microsprint 1 para pruebas E2E se usara ESPRESSO, que es un framework para
 ## 5. Flujo de pantallas
 
 ![FlujoHabiticaMovil](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/FlujoHabiticaMovil.jpg)
+
+## 6. Despliegue de aplicación en ambiente local
+
