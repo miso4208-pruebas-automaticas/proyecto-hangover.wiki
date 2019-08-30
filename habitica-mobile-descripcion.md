@@ -81,3 +81,4 @@ En el microsprint 1 para pruebas E2E se usara ESPRESSO, que es un framework para
 
 ## 6. Despliegue de aplicación en ambiente local
 
+![DespliegueAndroidStudio](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/DespliegueHabiticaAndroid.png)
