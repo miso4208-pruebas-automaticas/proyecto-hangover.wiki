@@ -8,6 +8,32 @@ https://github.com/miso4208-pruebas-automaticas/habitica-android.git
 Al registrar las tareas las convierte en un desafio donde las personas van ganando poderes por cumplir con sus tareas.
 La interacción es generada por medio de un avatar, que es privado, es decir otro usuario no tiene acceso a este.
 Existen desafios y manejo de niveles a medida que se van superando tareas, haciendo que la interaccion con la aplicación sea interesante y retadora. Al ser un juego de productividad permite el registro del avance diario, permitiendo su seguimiento en la aplicacion web o movil. |
+## Sobre la aplicación:
+
+### Versión: 
+La ultima versión de la aplicación es 2.0.3 del 16 de Agosto de 2019, requiere android 5.0 o versiones posteriores
+
+### Seguridad:
+En cuanto a la seguridad la aplicación cuenta con autenticación por medio de usuario y contraseña, se integra con las API de Facebook y Google, cuenta con un API propio que permite interacturar con aplicaciones de terceros a través del No. de usuario y un Token
+
+### Notificaciones
+Permite personalizar la recepción de notificaciones con respecto a los mensajes privados, los desafios, las gemas, las invitaciones a las party, entre otras, así mismo, permite establecer un recordatorio diario para la realización de las tareas.
+
+### Instalación:
+Para la instalación se requiere tener el ANDROID SDK
+Android SDK Build-Tools 27.0.3
+Ademas usar gradle para el manejo de dependencias. El proyecto ya cuenta con un wrapper instalado version 5.6.
+
+### Modulos
+
+El repositorio cuenta con 16 paquetes, uno de utilidades en Klotin, gradle
+
+![modulo](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/calendula/modulos.png)
+ 
+### Test unitarios
+
+El repositorio cuenta con pruebas unitarias sobre el modulo API, los datos, algunos Helpers, entre otros haciendo uso de robolectric.
+
 ## 2. Funcionalidades que hacen parte del Core y deben ser probadas
 | Funcionalidades |
 | --- |
