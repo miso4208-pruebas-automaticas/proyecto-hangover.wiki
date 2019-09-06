@@ -10,7 +10,7 @@
   * [Calendula](calendula-descripcion)
   ### Arquitectura de Proyecto
   * [Arquitectura](Arquitectura-Proyecto-(V2))
-  * [Atributos de Calidad](Atributos-de-calidad)
+  * [Atributos de Calidad](Atributos-de-calidad-(V2))
   ### Estrategia de pruebas
   * [Habitica Web](Habitica-Web---Estrategia-de-pruebas)
   * [Habitica Movil](Habitica-Mobile--Estrategia-de-pruebas)
@@ -27,4 +27,4 @@
 [Habitica-Mobile--Estrategia-de-pruebas]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Mobile--Estrategia-de-pruebas
 [Arquitectura-Proyecto]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Arquitectura-Proyecto
 [Arquitectura-Proyecto-(V2)]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Arquitectura-Proyecto-(V2)
-[Atributos-de-calidad]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Atributos-de-calidad
+[Atributos-de-calidad-(V2)]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Atributos-de-calidad-(V2)
