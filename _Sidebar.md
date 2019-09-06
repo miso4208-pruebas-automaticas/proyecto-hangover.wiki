@@ -1,9 +1,9 @@
 # Proyecto
 * [Home](home)
   * [Bitacora](bitacora)
-## SPRINT ANTERIORES
+## Sprint Anteriores
   * [Sprint 1](sprint1)
-## ACTUAL
+## Actual
   ### Descripción de las aplicaciones
   * [Habitica Web](habitica-web-descripcion)
   * [Habitica Movil](habitica-mobile-descripcion)
