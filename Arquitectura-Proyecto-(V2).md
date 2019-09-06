@@ -8,7 +8,7 @@
 
 Esta vista permite aclarar los componentes que soportaran las diferentes funcionalidades ofrecidas por el sistema de pruebas en su parte Front.
 
-![front](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/front.png)# 
+![front](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/front.png) 
 
 | Elemento | Responsabilidades |
 | --- | --- |
