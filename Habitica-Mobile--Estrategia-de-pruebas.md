@@ -1,4 +1,7 @@
-### 1. Estrategia de pruebas
+## Dirección del repositorio: 
+https://github.com/miso4208-pruebas-automaticas/habitica-android.git
+
+## 1. Estrategia de pruebas
 ### 1.1 Descripción de la aplicación
 
 Habitica es una aplicación de seguimiento a tareas diarias catalogado como una app de productividad por medio de juego de roles. La arquitectura de esta aplicación es Kotlin que corre sobre la máquina virtual de JAVA, el proyecto está construido con Gradle como manejador de paquetes y Android-tools. El proyecto cuenta con 67 contribuidores.
