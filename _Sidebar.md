@@ -16,7 +16,7 @@
   * [Habitica Movil](Habitica-Mobile--Estrategia-de-pruebas)
   * [Calendula](Calendula-Estrategia-de-pruebas)
 
-          [home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
+[home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
 [sprint1]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Sprint-1
 [bitacora]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Bitacora
 [habitica-web]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Web
