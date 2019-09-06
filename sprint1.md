@@ -1,5 +1,4 @@
-###  (MicroSprint)
-
+# Sprint 1
 ## Aplicaciones escogidas
 
 1. [Habitica Web](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Habitica-Web)
