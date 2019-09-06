@@ -1,3 +1,6 @@
+# Dirección del repositorio: 
+https://github.com/miso4208-pruebas-automaticas/habitica.git
+
 # Tecnologia Aplicación
 Las siguientes son las tecnologias utilizadas por habitica en su parte web:
 
