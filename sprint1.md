@@ -6,4 +6,4 @@
 * [Calendula](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Calendula)
 
 ## Arquitectura
-* [Arquitectura Proyecto](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Arquitectura-Proyecto)
+* [Arquitectura Proyecto (V1)](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Arquitectura-Proyecto-(V1))
