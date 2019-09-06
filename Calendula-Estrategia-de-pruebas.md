@@ -1,4 +1,4 @@
-## Dirección del repositorio: 
+## Dirección del repositorio 
 https://github.com/miso4208-pruebas-automaticas/calendula.git
 
 ## 1. Estrategia de pruebas
