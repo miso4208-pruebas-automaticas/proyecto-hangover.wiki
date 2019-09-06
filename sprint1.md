@@ -7,3 +7,4 @@
 
 ## Arquitectura
 * [Arquitectura Proyecto (V1)](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Arquitectura-Proyecto-(V1))
+* [Atributos de calidad (V1)](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Atributos-de-calidad-(V1))
