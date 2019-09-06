@@ -12,3 +12,4 @@
 |29.08.19 | Información Resultado Sprint 1 | Se complementa información Calendula, instalación, evidencia de pruebas |
 |29.08.19| Información aplicación web | Se completa la información a nivel de como esta construida la aplicación y   a que componentes se le van a realizar pruebas. |
 |06.09.19| Ajuste Wiki | Basado en la reunion con el tutor se realiza una organización de la wiki donde en los menus principales solo se muestra la información mas reciente y se tiene un menu para ver los sprint anteriores, esto para poder ver la evolución del proyecto.|
+|06.09.19| Ajuste arquitectura | se realizan ajustes a la definición de arquitectura basado en los comentarios realizados por el tutor.|
