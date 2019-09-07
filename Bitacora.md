@@ -15,3 +15,4 @@
 |06.09.19| Ajuste arquitectura | se realizan ajustes a la definición de arquitectura basado en los comentarios realizados por el tutor.|
 |07.09.19| Resultado Pruebas E2E | Se suben evidencias de pruebas E2E realizadas en cypress para habitica web y adb monkey para calendula.|
 |07.09.19| Creación Repositorio Pruebas | Se crea repositorio para desarrollar las pruebas E2E.|
+|07.09.19| Resultado ejecución monkey Habitica | Se corren y sube evidencia de monkey para Habitica mobile.|
