@@ -17,6 +17,8 @@
   * [Calendula](Calendula-Estrategia-de-pruebas)
   ### Resultado de pruebas
   ## E2E
+  * [Habitica Web](Resultado-de-pruebas-habitica-web)
+  * [Habitica Movil](Resultado-de-pruebas-habitica-mobile)
   * [Calendula](Resultado-de-pruebas)
 
 [home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
