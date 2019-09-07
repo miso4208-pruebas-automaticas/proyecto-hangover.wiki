@@ -1,4 +1,4 @@
-# Cypress Monkey
+# Cypress Monkey: Habitica Web
 ## Repositorio:
  [https://github.com/miso4208-pruebas-automaticas/Test_Habitica_web/tree/master/E2E_Cypress/cypress](repo)
 
