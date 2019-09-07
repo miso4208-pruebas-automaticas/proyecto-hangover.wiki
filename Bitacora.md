@@ -14,4 +14,4 @@
 |06.09.19| Ajuste Wiki | Basado en la reunion con el tutor se realiza una organización de la wiki donde en los menus principales solo se muestra la información mas reciente y se tiene un menu para ver los sprint anteriores, esto para poder ver la evolución del proyecto.|
 |06.09.19| Ajuste arquitectura | se realizan ajustes a la definición de arquitectura basado en los comentarios realizados por el tutor.|
 |07.09.19| Resultado Pruebas E2E | Se suben evidencias de pruebas E2E realizadas en cypress para habitica web y adb monkey para calendula.|
-|07.09.19| CreaciónRepositorio Pruebas | Se crea repositorio para desarrollar las pruebas E2E.|
+|07.09.19| Creación Repositorio Pruebas | Se crea repositorio para desarrollar las pruebas E2E.|
