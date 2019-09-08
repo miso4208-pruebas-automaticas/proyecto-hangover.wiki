@@ -1,6 +1,6 @@
 ## Diagrama infraestructura
 
-![Arquitectura de infraestructura](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/ArquitecturaApp.png)
+![Arquitectura de infraestructura](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/images/ArquitecturaApp3.png)
 
 | Elemento | Responsabilidades |
 | --- | --- |
@@ -8,6 +8,7 @@
 |WebServer | Se trata de una Instancia EC2 desplegada en AWS que se encarga de interactuar con el usuario, ahí se puede escoger la aplicación y que tipo de pruebas se van a realizar |
 |Base de datos | Es una base de datos no relacional DynamoDB que permite guardar las parametrizaciones de las apps y de los tipos de pruebas a realizar sobre ellas|
 |SQS Cola de procesos | Se encarga de recibir las ordenes de los procesos a ejecutar provenientes del WebServer|
+|WorkerServer | Se encarga de recibir las ordenes de los procesos a ejecutar provenientes de la SQS y levantar el worker indicado para realizar el proceso|
 |Workers | Instancias EC2 desplegadas en AWS que se encargan de ejecutar el proceso de pruebas del frameWork especifico que se requiere probar |
 |S3| Sistema de almacenamiento que se utilizara para guardar los reportes de los resultados generados por los procesos de pruebas|
 
