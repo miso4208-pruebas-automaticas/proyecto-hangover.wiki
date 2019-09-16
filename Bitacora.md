@@ -16,3 +16,6 @@
 |07.09.19| Resultado Pruebas E2E | Se suben evidencias de pruebas E2E realizadas en cypress para habitica web y adb monkey para calendula.|
 |07.09.19| Creación Repositorio Pruebas | Se crea repositorio para desarrollar las pruebas E2E.|
 |07.09.19| Resultado ejecución monkey Habitica | Se corren y sube evidencia de monkey para Habitica mobile.|
+|13.09.19| Creación aplicación front | Se crea aplicación (hangover-front) la cual permite la administración y ejecución de pruebas para proyectos web y mobile|
+|14.09.19| Creación aplicación back | Se crea aplicación Dispatcher encargado de recibir las solicitudes del front para la ejecución de pruebas y levantar el worker correspondiente|
+|15.09.19| Actualización wiki | Se actualiza la wiki con información del código fuente de los proyectos que hacen parte de la aplicación de pruebas|
