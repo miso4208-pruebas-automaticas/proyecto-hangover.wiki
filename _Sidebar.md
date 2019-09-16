@@ -12,6 +12,8 @@
   * [Arquitectura](Arquitectura-Proyecto-(V2))
   * [Atributos de Calidad](Atributos-de-calidad-(V2))
   * [Repositorio Código Fuente](Repositorio)
+  ### Aplicacion 
+  * [Hangover Front](Hangover-Front)
   ### Estrategia de pruebas
   * [Habitica Web](Habitica-Web---Estrategia-de-pruebas)
   * [Habitica Movil](Habitica-Mobile--Estrategia-de-pruebas)
@@ -35,3 +37,4 @@
 [Arquitectura-Proyecto-(V2)]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Arquitectura-Proyecto-(V2)
 [Atributos-de-calidad-(V2)]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Atributos-de-calidad-(V2)
 [Repositorio]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Repositorio
+[Hangover-Front]:https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Hangover-Front
