@@ -12,7 +12,7 @@
   * [Arquitectura](Arquitectura-Proyecto-(V2))
   * [Atributos de Calidad](Atributos-de-calidad-(V2))
   * [Repositorio Código Fuente](Repositorio)
-  ### Aplicacion 
+  ### Aplicación 
   * [Hangover Front](Hangover-Front)
   ### Estrategia de pruebas
   * [Habitica Web](Habitica-Web---Estrategia-de-pruebas)
