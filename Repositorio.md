@@ -8,4 +8,8 @@
 
 ## Cypress Worker
 ### Repositorio código fuente
-[https://github.com/miso4208-pruebas-automaticas/cypressWorker](https://github.com/miso4208-pruebas-automaticas/cypressWorker)
+[https://gitlab.com/alejitro/workercypress](https://gitlab.com/alejitro/workercypress)
+
+## Monkeys Worker
+### Repositorio código fuente
+[https://github.com/apbonillab/worker_monkey_adb](https://github.com/apbonillab/worker_monkey_adb)
