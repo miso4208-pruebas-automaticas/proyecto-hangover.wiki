@@ -10,6 +10,6 @@
 ### Repositorio código fuente
 [https://gitlab.com/alejitro/workercypress](https://gitlab.com/alejitro/workercypress)
 
-## Monkeys Worker
+## ANDROID Worker
 ### Repositorio código fuente
 [https://github.com/apbonillab/worker_monkey_adb](https://github.com/apbonillab/worker_monkey_adb)
