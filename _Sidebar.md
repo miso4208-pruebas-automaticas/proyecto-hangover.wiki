@@ -11,7 +11,7 @@
   ### Arquitectura de Proyecto
   * [Arquitectura](Arquitectura-Proyecto-(V2))
   * [Atributos de Calidad](Atributos-de-calidad-(V2))
-  * [Repositorio Código](Repositorio)
+  * [Repositorio Código Fuente](Repositorio)
   ### Estrategia de pruebas
   * [Habitica Web](Habitica-Web---Estrategia-de-pruebas)
   * [Habitica Movil](Habitica-Mobile--Estrategia-de-pruebas)
