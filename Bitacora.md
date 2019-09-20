@@ -21,3 +21,4 @@
 |15.09.19| Actualización wiki | Se actualiza la wiki con información del código fuente de los proyectos que hacen parte de la aplicación de pruebas|
 |18.09.19| Worker Android | Se modifica worker para pruebas android de habitica y calendula
 |20.09.19| Worker Android | Se incluye generacion de archivo con resultado de random testing 
+|20.09.29| Documentación | Se incluye información de endpoints expuestos en worker para Random testing Android
