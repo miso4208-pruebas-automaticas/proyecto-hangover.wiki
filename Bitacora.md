@@ -22,3 +22,4 @@
 |18.09.19| Worker Android | Se modifica worker para pruebas android de habitica y calendula
 |20.09.19| Worker Android | Se incluye generacion de archivo con resultado de random testing 
 |20.09.29| Documentación | Se incluye información de endpoints expuestos en worker para Random testing Android
+|20.09.29| Pruebas calabash | Se incluye información de endpoints expuestos en worker para test calabash BDD
