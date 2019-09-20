@@ -12,4 +12,4 @@
 
 ## ANDROID Worker
 ### Repositorio código fuente
-[https://github.com/apbonillab/worker_monkey_adb](https://github.com/apbonillab/worker_monkey_adb)
+[https://github.com/miso4208-pruebas-automaticas/Android_worker](workerandroid)
