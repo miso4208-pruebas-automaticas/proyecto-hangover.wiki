@@ -1,0 +1,3 @@
+| Endpoint                        | Request   | Descripción |
+|---------------------------------|-----------|-------------|
+| /test/random | { "app": <CALENDULA ó HABITICA>, "number": <numero de ejecuciones>, "code": <código único de prueba>, "path_project": ruta de despliegue/worker_monkey_adb"}| Generar Random testing para la aplicación seleccionada, enviando el número de ejecuciones de forma parametrizable
