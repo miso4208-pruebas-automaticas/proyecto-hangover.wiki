@@ -19,3 +19,5 @@
 |13.09.19| Creación aplicación front | Se crea aplicación (hangover-front) la cual permite la administración y ejecución de pruebas para proyectos web y mobile|
 |14.09.19| Creación aplicación back | Se crea aplicación Dispatcher encargado de recibir las solicitudes del front para la ejecución de pruebas y levantar el worker correspondiente|
 |15.09.19| Actualización wiki | Se actualiza la wiki con información del código fuente de los proyectos que hacen parte de la aplicación de pruebas|
+|18.09.19| Worker Android | Se modifica worker para pruebas android de habitica y calendula
+|20.09.19| Worker Android | Se incluye generacion de archivo con resultado de random testing 
