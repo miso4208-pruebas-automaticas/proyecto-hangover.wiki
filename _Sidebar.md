@@ -23,6 +23,8 @@
   * [Habitica Web](Resultado-de-pruebas-habitica-web)
   * [Habitica Movil](Resultado-de-pruebas-habitica-mobile)
   * [Calendula](Resultado-de-pruebas)
+ ### Documentación repositorios - Servicios
+* [Worker Android](Worker-Android)
 
 [home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
 [sprint1]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Sprint-1
