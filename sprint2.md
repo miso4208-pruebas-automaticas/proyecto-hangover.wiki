@@ -53,3 +53,8 @@ Semilla: seed=1569294875580 count=20
 
 **Cypress:**
 
+Se implementa un worker para realizar las pruebas sobre la aplicación habitica Web
+
+El video de la ejecución de pruebas se encuentra en el siguiente link
+
+[Pruebas cypress habitica Web](https://youtu.be/r5XqZv3Vvh4)
