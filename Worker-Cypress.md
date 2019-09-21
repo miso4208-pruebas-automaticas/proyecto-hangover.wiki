@@ -1,7 +1,9 @@
-## Worker para pruebas headless cypress sobre Habitica Web
+## ENDPOINTS:
 
-Se desarrolla un worker en NodeJS para realizar las pruebas de las funcionalidades definidas en Habitica Web
+| Nº | Endpoint                        | Request   | Descripción |
+|---|---------------------------------|-----------|-------------|
+| 1 | /test/cypress | peticion tipo get| Generar pruebas headless de cypress para la aplicación seleccionada, con un script de pruebas previamente establecido|
 
-A continuación se puede observar un video del funcionamiento del worker
+A continuación se puede observar un video del funcionamiento del worker y su respectivo endpoint
 
 [Video Worker Cypress](https://youtu.be/r5XqZv3Vvh4)
