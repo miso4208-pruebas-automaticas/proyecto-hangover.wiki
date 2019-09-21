@@ -25,6 +25,7 @@
   * [Calendula](Resultado-de-pruebas)
  ### Documentación repositorios - Servicios
 * [Worker Android](Worker-Android)
+* [Worker Cypress](Worker Cypress)
 
 [home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
 [sprint1]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Sprint-1
