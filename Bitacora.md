@@ -23,3 +23,5 @@
 |20.09.19| Worker Android | Se incluye generacion de archivo con resultado de random testing 
 |20.09.29| Documentación | Se incluye información de endpoints expuestos en worker para Random testing Android
 |20.09.29| Pruebas calabash | Se incluye información de endpoints expuestos en worker para test calabash BDD
+|20.10.4| Ejecución pruebas | Se realiza ejecución de pruebas E2E desde la aplicación front
+|20.10.6| Ejecución pruebas y reportes | Se realiza desarrollo para donde se pueden generar los reportes de las pruebas ejecutadas
