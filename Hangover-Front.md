@@ -4,4 +4,5 @@ A medida que avanzan los sprint la aplicación del proyecto va evolucionando con
 
 La siguiente es la url donde se puede probar la aplicación:
 
-[https://hangover-front.web.app/home](https://hangover-front.web.app/home)
+
+![demo-reports](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/blob/master/docs/demos-front/report-18-09-29.gif)
