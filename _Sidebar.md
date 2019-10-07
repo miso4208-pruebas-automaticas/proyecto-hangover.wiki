@@ -25,8 +25,9 @@
   * [Habitica Movil](Resultado-de-pruebas-habitica-mobile)
   * [Calendula](Resultado-de-pruebas)
  ### Documentación repositorios - Servicios
-* [Worker Android](Worker-Android)
-* [Worker Cypress](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Worker-Cypress)
+  * [Hangover dispatcher](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Hangover-dispatcher)
+  * [Worker Android](Worker-Android)
+  * [Worker Cypress](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Worker-Cypress)
 
 [home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
 [sprint1]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Sprint-1
