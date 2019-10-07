@@ -25,3 +25,4 @@
 |20.09.29| Pruebas calabash | Se incluye información de endpoints expuestos en worker para test calabash BDD
 |20.10.04| Ejecución pruebas | Se realiza ejecución de pruebas E2E desde la aplicación front
 |20.10.06| Ejecución pruebas y reportes | Se realiza desarrollo para donde se pueden generar los reportes de las pruebas ejecutadas
+|20.10.06| documentación dispatcher | Se realiza documentación de los servicios expuestos por el dispatcher
