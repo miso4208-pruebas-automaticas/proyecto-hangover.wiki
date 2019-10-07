@@ -2,9 +2,9 @@
  ### Repositorio código fuente
 [https://github.com/miso4208-pruebas-automaticas/hangover-front](https://github.com/miso4208-pruebas-automaticas/hangover-front)
 
-## Dispatcher
+## Hangover Dispatcher
 ### Repositorio código fuente
-[https://github.com/miso4208-pruebas-automaticas/dispatcher](https://github.com/miso4208-pruebas-automaticas/dispatcher)
+[https://github.com/miso4208-pruebas-automaticas/hangover-dispatcher](https://github.com/miso4208-pruebas-automaticas/hangover-dispatcher)
 
 ## Cypress Worker
 ### Repositorio código fuente
