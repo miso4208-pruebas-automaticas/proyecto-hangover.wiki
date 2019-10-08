@@ -4,6 +4,7 @@
 ## Sprint Anteriores
   * [Sprint 1](sprint1)
   * [Sprint 2](sprint2)
+  * [Sprint 3](sprint3)
 ## Actual
   ### Descripción de las aplicaciones
   * [Habitica Web](habitica-web-descripcion)
