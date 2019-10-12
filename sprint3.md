@@ -10,5 +10,24 @@ Para este sprint se tienen las siguientes modificaciones a nivel de arquitectura
   * [Estrategia Habitica Mobile](Estrategia_habitica_mobile)
   * [Estrategia Calendula](Estrategia_Calendula)
 
+### Documentación repositorios servicios
+
+
+[Dispatcher](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Hangover-dispatcher)
+
+[Worker Random](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Worker-Android)
+
+[Worker BDD](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Worker-BDD)
+
+[Worker Cypress](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Worker-Cypress)
+
 ### Repositorios
+
+[Dispatcher](https://github.com/miso4208-pruebas-automaticas/hangover-dispatcher)
+
+[Worker Random](https://github.com/miso4208-pruebas-automaticas/Android_worker)
+
+[Worker BDD](https://github.com/miso4208-pruebas-automaticas/worker-bdd)
+
+[Worker Cypress](https://github.com/miso4208-pruebas-automaticas/workerWebCypress)
 
