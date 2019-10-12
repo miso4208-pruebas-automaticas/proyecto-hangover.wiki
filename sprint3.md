@@ -21,6 +21,9 @@ Para este sprint se tienen las siguientes modificaciones a nivel de arquitectura
 
 [Worker Cypress](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Worker-Cypress)
 
+[Worker Cypress VRT](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Worker-Cypress)
+
+
 ### Repositorios
 
 [Dispatcher](https://github.com/miso4208-pruebas-automaticas/hangover-dispatcher)
@@ -31,3 +34,4 @@ Para este sprint se tienen las siguientes modificaciones a nivel de arquitectura
 
 [Worker Cypress](https://github.com/miso4208-pruebas-automaticas/workerWebCypress)
 
+[Worker Cypress VRT](https://github.com/miso4208-pruebas-automaticas/CypressVRT)
