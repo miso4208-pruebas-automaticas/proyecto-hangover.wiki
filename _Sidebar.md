@@ -27,7 +27,8 @@
   * [Calendula](Resultado-de-pruebas)
  ### Documentación repositorios - Servicios
   * [Hangover dispatcher](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Hangover-dispatcher)
-  * [Worker Android](Worker-Android)
+  * [Worker Random](Worker-Android)
+  * [Worker BDD](Worker-BDD)
   * [Worker Cypress](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Worker-Cypress)
 
 [home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
