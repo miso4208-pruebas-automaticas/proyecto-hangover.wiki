@@ -2,5 +2,5 @@ Para correr las pruebas con el repositorio, primero se va a la carpeta principal
 
 Las pruebas se hicieron a la pagina de Habitica. 
 
-
+Video Worker Cypress VRT](https://youtu.be/r5XqZv3Vvh4)
 
