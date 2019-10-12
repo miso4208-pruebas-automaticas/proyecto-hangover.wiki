@@ -9,7 +9,7 @@
 **Endpoint : 1**
 
 curl -X POST \
-  http://localhost:8002/test/calabash \
+  http://localhost:8001/test/calabash \
   -H 'Accept: */*' \
   -H 'Accept-Encoding: gzip, deflate' \
   -H 'Cache-Control: no-cache' \
