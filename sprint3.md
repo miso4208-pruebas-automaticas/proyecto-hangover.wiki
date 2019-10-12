@@ -6,22 +6,9 @@ Para este sprint se tienen las siguientes modificaciones a nivel de arquitectura
 
 ### Estrategia de pruebas
 
-## Habitica Web
-
   * [Estrategia Habitica web](Estrategia_habitica_web)
-
-
-## Habitica Mobile
-
-## 1. Estrategia de pruebas
-### 1.1 Descripción de la aplicación
-Habitica mobile es una aplicación que permite registrar tareas y habitos, funcioando como un juego donde se obtienen puntos y es posible obtener premios por los logros alcanzados.
-
-## Calendula Mobile
-
-## 1. Estrategia de pruebas
-### 1.1 Descripción de la aplicación
-Calendula es una aplicación que permite llevar el registro de medicamentos y tomas, asi como sincronizar diferentes tipos de medicamentos y formulas.
+  * [Estrategia Habitica Mobile](Estrategia_habitica_mobile)
+  * [Estrategia Calendula](Estrategia_Calendula)
 
 ### Repositorios
 
