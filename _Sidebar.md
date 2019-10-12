@@ -30,6 +30,7 @@
   * [Worker Random](Worker-Android)
   * [Worker BDD](Worker-BDD)
   * [Worker Cypress](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Worker-Cypress)
+  * [Worker Cypress VRT](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Worker-Cypress-VRT)
 
 [home]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki
 [sprint1]: https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Sprint-1
