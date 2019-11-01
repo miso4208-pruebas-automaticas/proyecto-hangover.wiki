@@ -3,7 +3,7 @@
 Para este sprint se tienen las siguientes modificaciones a nivel de arquitectura:
 * Se define la creación de html como resultado de las pruebas generacion de reportes.
 * Se realiza la construcción de la base datos en Mysql que permite la administración de aplicaciones.
-* Se crea un worker que permite la generación de datos automáticos que funcionan como insumos para las pruebas E2E de Habitica y calendula. Este worker esta creado en node y se integra con Mockaroo, para la generación automática de datos de pruebas.
+* Se configura el api en Mockaroo que permite la generación de datos automáticos, para el registro en calendula y habitica, esto con el fin de tener la opción de visualizar desde el front los esquemas de forma automática indicando la cantidad de registros que se requiere, se espera integrar este consumo como datos de entrada para las pruebas generadas en sprint pasados.
 
 ### Estrategia de pruebas
 
