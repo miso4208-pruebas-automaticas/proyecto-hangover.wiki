@@ -21,3 +21,12 @@ Para esta iteración nos enfocamos en el registro de personas en Habitica web, y
 ### 1.5  Tipos y niveles de pruebas.
 Pruebas E2E:
 Se implementan scripts E2E para hacer pruebas de flujo completo sobre las funcionalidades referentes a registro de nuevos usuarios, con el cambio de hacerse con datos aleatorios.
+
+### 1.6 Generación de reportes
+
+Cypress:
+Se implementa el generador de reportes Mochawesome-report que permite generar reportes mas amigables para el usuario en un archivo HTML
+
+Cucumber:
+
+Se implementa el generador de reportes wdio-cucumberjs-json-reporter que permite generar reportes mas amigables para el usuario en un archivo json
