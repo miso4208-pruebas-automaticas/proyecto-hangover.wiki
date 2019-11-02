@@ -4,6 +4,7 @@ Para este sprint se tienen las siguientes modificaciones a nivel de arquitectura
 * Se define la creación de html como resultado de las pruebas generacion de reportes.
 * Se realiza la construcción de la base datos en Mysql que permite la administración de aplicaciones.
 * Se configura el api en Mockaroo que permite la generación de datos automáticos, para el registro en calendula y habitica, esto con el fin de tener la opción de visualizar desde el front los esquemas de forma automática indicando la cantidad de registros que se requiere, se espera integrar este consumo como datos de entrada para las pruebas generadas en sprint pasados.
+* Se crea un worker para cypress integrado con mockaro para generación automática de datos, e integrarlos con las pruebas.
 
 ### Estrategia de pruebas
 
