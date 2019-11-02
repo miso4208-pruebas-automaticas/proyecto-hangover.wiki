@@ -21,8 +21,10 @@
 |15.09.19| Actualización wiki | Se actualiza la wiki con información del código fuente de los proyectos que hacen parte de la aplicación de pruebas|
 |18.09.19| Worker Android | Se modifica worker para pruebas android de habitica y calendula
 |20.09.19| Worker Android | Se incluye generacion de archivo con resultado de random testing 
-|20.09.29| Documentación | Se incluye información de endpoints expuestos en worker para Random testing Android
-|20.09.29| Pruebas calabash | Se incluye información de endpoints expuestos en worker para test calabash BDD
-|20.10.04| Ejecución pruebas | Se realiza ejecución de pruebas E2E desde la aplicación front
-|20.10.06| Ejecución pruebas y reportes | Se realiza desarrollo para donde se pueden generar los reportes de las pruebas ejecutadas
-|20.10.06| documentación dispatcher | Se realiza documentación de los servicios expuestos por el dispatcher
+|20.09.19| Documentación | Se incluye información de endpoints expuestos en worker para Random testing Android
+|20.09.19| Pruebas calabash | Se incluye información de endpoints expuestos en worker para test calabash BDD
+|05.10.19| Ejecución pruebas | Se realiza ejecución de pruebas E2E desde la aplicación front
+|10.10.19| Ejecución pruebas y reportes | Se realiza desarrollo para donde se pueden generar los reportes de las pruebas ejecutadas
+|15.10.19| documentación dispatcher | Se realiza documentación de los servicios expuestos por el dispatcher
+|20.10.19| Modulo Administración | Se crea el modulo de administración el cual permite crear aplicaciones, niveles de prueba y tipos de prueba.
+|27.10.19| Generación de datos automáticos | Se crea pantalla a nivel front para generar datos automáticos por aplicación.
