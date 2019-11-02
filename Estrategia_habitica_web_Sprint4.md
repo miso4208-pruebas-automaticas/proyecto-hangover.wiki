@@ -25,6 +25,7 @@ Se implementan scripts E2E para hacer pruebas de flujo completo sobre las funcio
 ### 1.6 Generación de reportes
 
 Cypress:
+
 Se implementa el generador de reportes Mochawesome-report que permite generar reportes mas amigables para el usuario en un archivo HTML
 
 Cucumber:
