@@ -26,6 +26,8 @@ Para este sprint se tienen las siguientes modificaciones a nivel de arquitectura
 
 [Generación automática datos Mockaroo](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Generación_automática_datos)
 
+[Worker Cypress Generación automatica datos](https://github.com/miso4208-pruebas-automaticas/proyecto-hangover/wiki/Generación_automática_datos_Worker)
+
 ### Repositorios
 
 [Dispatcher](https://github.com/miso4208-pruebas-automaticas/hangover-dispatcher)
@@ -37,3 +39,5 @@ Para este sprint se tienen las siguientes modificaciones a nivel de arquitectura
 [Worker Cypress](https://github.com/miso4208-pruebas-automaticas/workerWebCypress)
 
 [Worker Cypress VRT](https://github.com/miso4208-pruebas-automaticas/CypressVRT)
+
+[Worker Cypress Generación automatica datos](https://github.com/miso4208-pruebas-automaticas/worker_random_data_cypress)
