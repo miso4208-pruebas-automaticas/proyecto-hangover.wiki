@@ -8,7 +8,11 @@
 
 ## Cypress Worker
 ### Repositorio código fuente
-[https://gitlab.com/alejitro/workercypress](https://gitlab.com/alejitro/workercypress)
+[https://github.com/miso4208-pruebas-automaticas/workerWebCypress.git](https://github.com/miso4208-pruebas-automaticas/workerWebCypress.git)
+
+## Cypress Worker Random Data
+### Repositorio código fuente
+[https://github.com/miso4208-pruebas-automaticas/worker_random_data_cypress.git](https://github.com/miso4208-pruebas-automaticas/worker_random_data_cypress.git)
 
 ## ANDROID Worker
 ### Repositorio código fuente
