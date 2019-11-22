@@ -33,7 +33,15 @@
 |10.11.19| Configuración de almacenamiento en S3 | Se realiza la creación de los respectivos buckets para el almacenamiento de los reportes generados por cada worker.
 |13.11.19| Implementación de worker cypress con datos automáticos | Se realiza la implementación del worker de cypress que hace uso de datos automaticos aleatorios haciendo usa de la herramienta Mockaroo
 |15.11.19| Reportes| Se realiza el proceso de generación de reportes en formato HTML por cada uno de los workers que se implementan.
-|18.11.19| Implementacion de colas SQS| Se realiza el proceso de implementar las diferentes colas en cada uno de los workers y su respectiva parametrizacion.
+|18.11.19| Implementación de colas SQS| Se realiza el proceso de implementar las diferentes colas en cada uno de los workers y su respectiva parametrizacion.
+|18.11.19| Implementación almacenamiento S3| Se realiza el proceso de implementar el almacenamiento en S3 para uno de los worker con el fin de hacer pruebas de concepto.
+|18.11.19| Prueba de concepto| Se hace el proceso de integración de los componentes a nivel de backend de la aplicación para realizar una prueba de concepto y validar el diseño arquitectónico de la misma.
+|20.11.19| Workers faltante| Una vez realizada la prueba de concepto de forma exitosa, se hace el proceso de implementar las colas, reportes y almacenamiento en S3 de los workers faltantes para completar el producto.
+|20.11.19| Integración al FrontEnd| Se realiza el proceso de integración del Backend con el FrontEnd de la aplicación. .
+
+
+
+
 
 
 
