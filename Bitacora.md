@@ -28,3 +28,14 @@
 |15.10.19| documentación dispatcher | Se realiza documentación de los servicios expuestos por el dispatcher
 |20.10.19| Modulo Administración | Se crea el modulo de administración el cual permite crear aplicaciones, niveles de prueba y tipos de prueba.
 |27.10.19| Generación de datos automáticos | Se crea pantalla a nivel front para generar datos automáticos por aplicación.
+|05.11.19| Colas en AWS | Se realiza la configuración de colas en AWS para cada uno de los workers a implementar
+|05.11.19| Implementación de dispacther | Se realiza la implementación de la instancia dispatcher que se encarga de recibir las peticiones de pruebas del front y encaminarlas a cada uno de los respectivos workers
+|10.11.19| Configuración de almacenamiento en S3 | Se realiza la creación de los respectivos buckets para el almacenamiento de los reportes generados por cada worker.
+|13.11.19| Implementación de worker cypress con datos automáticos | Se realiza la implementación del worker de cypress que hace uso de datos automaticos aleatorios haciendo usa de la herramienta Mockaroo
+|15.11.19| Reportes| Se realiza el proceso de generación de reportes en formato HTML por cada uno de los workers que se implementan.
+|18.11.19| Implementacion de colas SQS| Se realiza el proceso de implementar las diferentes colas en cada uno de los workers y su respectiva parametrizacion.
+
+
+
+
+
